@@ -2,18 +2,30 @@
 <html lang="en">
 <head>
     <title>Richard Churchman | Software Architect in Cyprus</title>
-    <meta name="description" content="Richard Churchman is a software architect based in Paphos, Cyprus. He specializes in scalable backend systems, AML, fraud monitoring, and real-time software architecture." />
-    <meta name="keywords" content="Richard Churchman, Cyprus developer, software architect, Paphos, C#, Node.js, TypeScript, PostgreSQL, Redis, RabbitMQ, Kafka, AML software, Jube, fraud detection, containerisation, Docker, remote developer, JetBrains, open-source AML" />
-    <meta name="author" content="Richard Churchman" />
-    <meta name="robots" content="index, follow" />
-    <meta charset="UTF-8" />
+    <meta name="description"
+          content="Richard Churchman is a software architect based in Paphos, Cyprus. He specializes in scalable backend systems, agentic AI, AML, fraud monitoring, and real-time software architecture."/>
+    <meta name="keywords"
+          content="Richard Churchman, Cyprus developer, software architect, Paphos, C#, Node.js, TypeScript, PostgreSQL, Redis, RabbitMQ, Kafka, AML software, agentic AI, AI agents, LLM, RAG, Jube, fraud detection, containerisation, Docker, remote developer, JetBrains, open-source AML, transaction monitoring"/>
+    <meta name="author" content="Richard Churchman"/>
+    <meta name="robots" content="index, follow"/>
+    <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="canonical" href="https://www.churchman.io/"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="Richard Churchman | Software Architect in Cyprus"/>
+    <meta property="og:description"
+          content="Richard Churchman is a software architect based in Paphos, Cyprus. He specializes in scalable backend systems, agentic AI, AML, fraud monitoring, and real-time software architecture."/>
+    <meta property="og:url" content="https://www.churchman.io/"/>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7WPHH4LE3"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
         gtag('js', new Date());
 
         gtag('config', 'G-C7WPHH4LE3');
@@ -74,10 +86,6 @@
             margin-top: 2rem;
         }
 
-        .contact-item {
-            margin-bottom: 0.5rem;
-        }
-
         @media (max-width: 600px) {
             body {
                 padding: 1.5rem;
@@ -90,46 +98,194 @@
     </style>
 </head>
 <body>
-<div class="container">
+<main class="container">
     <h1>Richard Churchman</h1>
 
-    <p>I am Richard Churchman, a software architect from Paphos, Cyprus.</p>
+    <p>I am Richard Churchman, a software architect from Paphos, Cyprus. Cyprus suits me — the timezone overlaps well with the Middle East, Africa, Europe and South East Asia (5am starts be damned), where most of my work is
+        concentrated. Welcome to my – unapologetically basic – personal bio. Here, you will find a foreword from
+        me, along with some contact information, and not much more. It is as much a note to myself as it is to the
+        outside
+        world — a public record of how I work and what I value, which has a way of keeping both honest.</p>
 
-    <p>Welcome to my – unapologetically basic – contact page. Here, you will find a brief foreword from me, along with some contact information, and not much more. If you are here, you probably already know me or have worked with me, and are looking for a way to get in touch.</p>
+    <p>I architect, develop and implement horizontally scalable, high-throughput software for real-time transaction and
+        event monitoring. My work tends to overlap software development, data engineering, advanced analytics, machine
+        learning (supervised and unsupervised classification), and increasingly agentic AI (to the extent AI is different from machine learning: integration, embedding, inference, and agents that do real work).</p>
 
-    <p>I architect, develop and implement horizontally scalable, high-throughput software for real-time transaction and event monitoring. My work tends to overlap software development, data engineering, machine learning (supervised and unsupervised classification), and increasingly AI (to the extent it is different from machine learning, integration, embedding and inference).</p>
-
-    <p> I have, over the years, been lucky to work with hundreds of clients across the world, including in banks, pharmaceutical logistics, airlines and startups, although I have tended to spend most of my time working on risk problems.</p>
+    <p>I have, over the years, been lucky to work with hundreds of clients across the world, including banks,
+        pharmaceutical logistics, airlines and startups, although I have tended to spend most of my time working on risk
+        problems. My background in financial services includes periods at card scheme and processor level. I have
+        previously taken software from inception through to acquisition by a US public company (make no mistake however,
+        these days my work is a deliberate choice — it has to give me a living doing something I enjoy,
+        independently, and crucially, not chasing anyone's rainbows, on any terms).</p>
 
     <h2>My preferences in software architecture</h2>
 
-    <p>In the back end, I work with <code>C#</code> and <code>TypeScript</code>, which would imply <code>.NET</code> and <code>Node</code>, respectively. Irrespective of language and runtime, I implement straightforward patterns; my code has a Controller, Service Layer, Data Layer, Repository Layer, always an ORM, sometimes quasi-CQRS, and of course migrations – but nothing ever more complex than that.</p>
+    <p>In the back end, I work with <code>C#</code> and <code>TypeScript</code>, which would imply <code>.NET</code> and
+        <code>Node</code>, respectively. Irrespective of language and runtime, I implement straightforward patterns; my
+        code has a Controller, Service Layer, Data Layer, Repository Layer, always an ORM, sometimes quasi-CQRS, and of
+        course migrations – but nothing ever more complex than that, concentrated with observability (i.e., Interlocked
+        Increment Counters), verbose logging and pleasant, useful documentation. I tend to hive off model recall (i.e.,
+        advanced analytics and machine learning) to microservices, although I am sensitive to microservice sprawl.</p>
 
-    <p>In the front end, I work with <code>Blazor</code> and <code>Angular</code>, as might be expected given the languages I declare myself to be comfortable with. For persistence, I typically use <code>PostgreSQL</code>, <code>Redis</code> (or <code>ValKey</code>) for caching, <code>RabbitMQ</code> for RPC messaging, or <code>Kafka</code> when replayable messaging is needed.</p>
+    <p>In the front end, I work with <code>Vue.js</code> and <code>daisyUI</code> on <code>Tailwind CSS</code>, as might be expected
+        given
+        the languages I declare myself to be comfortable with. For persistence, I typically use <code>PostgreSQL</code>
+        (i.e., configuration and serialised transactions), <code>Redis</code> (or
+        <code>Valkey</code>) for caching and idempotency, <code>RabbitMQ</code> for RPC messaging, or <code>Kafka</code>
+        when replayable messaging is needed.</p>
 
-    <p>I enjoy using <code>Python</code> and <code>R</code>, but am disinclined to use them for anything other than data analysis or training portable ML models.</p>
+    <p>I enjoy working with <code>R</code>, though I generally use it only for advanced analytics and training portable
+        models, rather than for general-purpose programming.</p>
 
-    <p>I’m a proponent of containerisation, and writing Dockerfiles and Compose setups is second nature. Being decent with Git is implicitly understood.</p>
+    <p>I'm a proponent of containerisation, and writing Dockerfiles and Compose setups is second nature. I favour Docker
+        Swarm over Kubernetes — a position I appreciate requires defending. When you are personally responsible for the
+        Total Cost of Ownership (TCO) of a production system, or have
+        the thankless task of keeping something at five nines, you think very differently about operational complexity.
+        Kubernetes is a remarkable piece of engineering that I have tremendous respect for, and would not hesitate to
+        recommend where the organisational scale justifies it. For the kind of fully active, highly available
+        architectures I tend to build — stretched across primary and disaster recovery zones, with etcd quorums, Patroni
+        managed PostgreSQL clusters, Redis Sentinel failover, and HAProxy routing — Docker Swarm delivers everything
+        that matters with a fraction of the cognitive and operational overhead. The right tool is the one you can defend
+        at three in the morning when something has gone wrong.</p>
 
-    <h2>My relationship with cloud infrastructure</h2>
-    <p>While I don’t hold myself out as a cloud infrastructure expert, my work makes it largely unavoidable. I use AWS, Azure, and Digital Ocean, and am comfortable with compute options (VMs, FaaS, containers), managed databases, cache, storage types (block/blob), virtual networks, floating IPs, and load balancers.</p>
+    <p>While I don't hold myself out as a cloud infrastructure expert, my work makes it largely unavoidable. I use AWS,
+        Azure, and DigitalOcean, and am comfortable with compute options (VMs, FaaS, containers), managed databases,
+        cache, storage types (block/blob), virtual networks, floating IPs, and load balancers.</p>
 
-    <h2>My work</h2>
-    <p>I spend most of my time working with clients on the training, support, and implementation of <a href="https://github.com/jube-dev/jube" target="_blank">Jube</a> – an open-source AML and fraud transaction monitoring platform which I wrote and maintain.</p>
+    <p>Being decent enough with Git is implicitly understood, as is a pipeline that says no. Mine run unit,
+        integration and browser tests (<code>Playwright</code>), static analysis (<code>CodeQL</code>), dynamic security
+        scanning (<code>ZAP</code>), container scanning (<code>Trivy</code>) and soak testing, with
+        <code>OpenTelemetry</code> to tell me what happened afterwards.</p>
 
-    <p>I also develop bespoke software under IP assignment. Commercially, my projects are structured similarly: hourly billing, ticket-based work, and milestone rollups by agreement.</p>
+    <h2>My preferences in Advanced Analytics</h2>
 
-    <p>I mostly work remotely, though I occasionally travel for on-site training where remote delivery is less effective.</p>
+    <p>I am a strong advocate of <code>R</code>, particularly when paired with RStudio, for rapid and effective data
+        exploration. My work in <code>R</code> typically involves base Linear and Logistic Regression, Neural Networks
+        for supervised learning, Decision Trees (C5 or Random Forests) for supervised learning, Support Vector Machines
+        for supervised learning, and Bayesian Networks for both supervised and unsupervised learning. I find stochastic
+        techniques highly powerful and often stress-test my models using Monte Carlo simulations. In my view, the real
+        "secret sauce" is feature engineering. To this end, I apply methodologies for building behaviourally rich
+        datasets, offloading heavy computation to databases while letting <code>R</code> handle lighter operations such as joins and further aggregation where appropriate. Where a model has to live inside the platform, I write
+        the training and scoring in <code>C#</code>.</p>
 
-    <p>I resolutely stick with Fedora Linux and prefer JetBrains IDEs (Rider, WebStorm, DataSpell, PyCharm). When needed, I use JIRA, Confluence, Jitsu, Proton (email/calendar), Matrix (chat) – and little else.</p>
+    <h2>I like embedded software development a lot…</h2>
+    <p>…although I'm admittedly not very good at it. Tinkering at that level does, however, give you a bare-metal
+        appreciation of software engineering — you quickly learn your bits from your bytes, and that data moving across
+        a pin or across a network are, at their core, just protocols. I tinker with ARM M4 microcontrollers and STM32
+        toolchains using C. You'd be surprised how little hardware and code you actually need for many IoT projects. The
+        satisfaction of
+        blinking your name in Morse code is unparalleled. Hear me now.</p>
+
+    <h2>A note about AI and agents</h2>
+
+    <p>I have a practical background in advanced analytics and machine learning, and a significant portion of my time
+        is now allocated to the arrangement and fine-tuning of Large Language Models (LLMs), Visual LLMs, and Embedding
+        Models. My approach to AI pipelines is, first and foremost, data. Good AI architecture is no less dependent on
+        data preparation and feature engineering than traditional machine learning — it is just less widely appreciated.
+        My pipelines typically combine tokenised context (structured data and traditional feature engineering), document
+        and image extraction, Visual LLM analysis, LLM inference, and LLM-as-a-judge techniques. I favour small,
+        targeted pipelines with narrow context, and prefer the smallest capable model available — something like a
+        mid-sized Qwen — with strong reasoning and fine-tuning support. RAG is often unavoidable, but it is a
+        compromise. I am acutely sensitive to inference and pipeline costs, and have structured some creative client
+        infrastructure to ensure AI value propositions remain profitable — with no reduction in outcome.</p>
+
+    <p>Agents are where things have moved quickest, and the same thinking applies. The model is the least trusted part
+        of the arrangement — agents act only through typed tools, within the user's permissions, with validation,
+        guardrails (prompt injection and personal data) and human approval where it matters. Anything that can be
+        deterministic code should be. I build them in <code>C#</code> on the Microsoft Agent Framework, and around them
+        sit the unglamorous parts that make it work: RAG, token budgeting, memory, and benchmarks that tell me whether a
+        smaller model can do the job. For long-running process orchestration I use stock <code>BPMN</code> rather than
+        reinventing it.</p>
+
+    <p>On a personal level, I use AI — Claude, specifically — as a force multiplier in my own development work. Claude
+        Code, with my own skills and <code>MCP</code> servers into the IDE and browser, plans, writes, reviews and tests
+        to my house patterns. I direct, and I answer for what ships. I want to be clear-eyed about this: nothing I have
+        observed leads me to conclude that these tools can be used effectively without genuine competence. In the hands
+        of someone who doesn't know what they're doing, they can really stitch you up. But as a research tool and a
+        synthesis of received wisdom, the productivity gains are real — I'd estimate a fourfold increase in my own
+        output. It has also developed me in areas where I was historically weak; my front-end skills previously
+        conformed to the mission statement "deal with it", and that is no longer quite so true.</p>
+
+    <p>It is sufficient to say, I don't just sling ChatGPT wrappers.</p>
+
+    <h2>My Services</h2>
+    <p>These days I spend almost all of my time on <a href="https://www.jube.io" target="_blank" rel="noopener noreferrer">Jube</a> — an <a
+            href="https://github.com/jube-home/aml-fraud-transaction-monitoring" target="_blank" rel="noopener noreferrer">Open-Source Anti-Money
+        Laundering (AML) and Fraud Detection Transaction Monitoring</a> platform which I wrote and maintain. It watches
+        transactions and events in real time, combining rules, velocity counters, sanctions screening and machine
+        learning (supervised and unsupervised) to decide what is worth stopping or investigating, with case management
+        for the people who do the investigating. It runs on your own infrastructure, with no lock-in.</p>
+
+    <p>Much of the above comes together in <em>Ask Jooby</em>, Jube's agentic layer: ask a question in plain language
+        and a hierarchy of well over a hundred narrow agents does the legwork, calling real platform functions and
+        showing every step. No menu to learn and no query language.</p>
+
+    <p>Jube is deployed in production at regulated financial institutions globally — the paradox being that my most
+        eyebrow-raising technology projects come from emerging markets, characterised by massive volumes and oftentimes
+        remarkable talent density. Jube is cloned at a rate that continues to surprise me — more so that commercial
+        referrals arrive from organisations I had no idea had even sat up and taken notice. Commercial services —
+        training, implementation, and enterprise support — are delivered through Jube Operations Limited under <a
+                href="https://www.jube.io/agreements/jtos-version-1-10/" target="_blank" rel="noopener noreferrer">published terms</a>. In keeping with
+        Jube's focus, I maintain guidance on anti-money laundering monitoring to ensure the platform keeps pace with
+        regulatory obligations.</p>
+
+    <p>I also run <a href="https://svirfd.com" target="_blank" rel="noopener noreferrer">svirfd.com</a>, a free community IP intelligence
+        dataset built from public sources, which Jube answers from memory.</p>
+
+    <h2>How I Work</h2>
+
+    <p>I resolutely stick with Fedora Linux and prefer JetBrains IDEs, particularly Rider and CLion. For
+        advanced
+        analytics and rapid data exploration, I use RStudio. I use the Google Workspace ecosystem for productivity in the
+        browser, JIRA for ticketing and Confluence for notes. Most of my business communications are via WhatsApp
+        Business or Slack, using Loom for showing not telling, with email reserved as a consolation prize at the end of the day. I use almost
+        nothing else, and relish the hygiene.</p>
+
+    <p>You won't find me on LinkedIn, because I am not a 12-year-old grappling with questions of identity. I often get
+        asked for a profile picture to show my commitment to being a good corporate gurner. I hereby present a picture
+        of a bedraggled cat, which is the best I will do:</p>
+
+    <img src="a-bedraggled-cat-as-requested.gif" alt="My name is Jeff." width="224" height="240" loading="lazy">
+
+    <p>I am fat and old so no point in pretending that fifteen-year-old headshot of me in a tie is my actual life being
+        lived.
+        As someone who freely admits that most of the people I work with are half my age and twice as smart, I say: More
+        power to you, you probably only need me to stop you doing the daftest of things that might not be obvious.</p>
+
+    <h2>A Little About The Self</h2>
+
+    <p>Outside of work, I have a keen interest in international relations and political writing. My personal ideology
+        sits at an unlikely intersection: Judea Pearl's work on causality, Gabor Maté's work on societal trauma, and
+        Thomas Paine's political clarion calls. I am a consequentialist pacifist — I loathe all things war (with
+        reluctant defensive doctrine carve-out) and surveillance. While often in tension with Paine, I can pragmatically acknowledge strengths and weaknesses across most political systems, holding the considered view
+        that they are only ever as good as the people and institutions behind them. Most of the world's problems, I truly believe, can be solved by an introspection of the two: where you find dysfunction, I will show you corruption. Honestly, whatever works, whatever balances hegemony, within reason (reaches for Rights of Man).
+        Although I don't like to travel much these days, through my historic work I have been privileged
+        to conclude, with unshakable conviction, that there is fundamentally nothing different between people of any
+        creed or culture. Most departures are more likely than not down to problems of governance and cognitive
+        dissonance (which is only stubborn through lack of alternative). For all the hyperbole humanity has to endure,
+        one would conclude that the Taif Accord (instructive, in part for the wrong reasons) and Good Friday Agreement
+        never happened.</p>
+
+    <p>My greatest pleasure in life is my family. My two boys — aged eight and twelve — are a daily reminder that I
+        am not about to get any smarter. It is, frankly, all downhill from here. Depressing, yet glorious, to be
+        regularly outsmarted by someone who still needs help with their shoelaces and believes – to the extent convenient – in Santa.</p>
+
+    <p>I quite like trains — not so much the trains themselves, but the infrastructure. Canals too, same reasoning.</p>
 
     <div class="contact">
         <h2>Contact</h2>
-        <p>If you'd like to discuss a project, explore a collaboration, or just reconnect, feel free to reach out directly.</p>
-        <div class="contact-item"><strong>Email:</strong> <a href="mailto:richard.churchman@churchman.io">richard.churchman@churchman.io</a></div>
-        <div class="contact-item"><strong>[Matrix]:</strong> <a href="https://matrix.to/#/@richard.churchman:matrix.org">@richard.churchman:matrix.org</a></div>
-        <div class="contact-item"><strong>GitHub:</strong> <a href="https://github.com/richard-churchman" target="_blank">github.com/richard-churchman</a></div>
+        <p>If any of the above resonates — technically, commercially, or otherwise — find me at Jube. Every route
+            below reaches me, and only me:</p>
+        <ul>
+            <li><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ19Nhl5MBHX4c5-kn7eSNkXMfgxu3V7n3WLNyQDja5sOPDbJ6kV-LdFQ793Pqe3iyrx_YljGMke">Book
+                a meeting</a> — thirty minutes, straight into my Google Calendar.</li>
+            <li><a href="https://wa.me/35797517137">WhatsApp</a>, SMS or call on +357 97517137.</li>
+            <li>Email <a href="mailto:richard.churchman@jube.io">richard.churchman@jube.io</a>.</li>
+            <li>Slack: send a Slack Connect invitation to the same address, from your own workspace.</li>
+        </ul>
+        <p>Commercial work is contracted through Jube Operations Limited under its <a
+                href="https://www.jube.io/agreements/jtos-version-1-10/">published terms</a>.</p>
     </div>
-</div>
+</main>
 </body>
 </html>
